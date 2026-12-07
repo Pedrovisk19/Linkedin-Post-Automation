@@ -103,8 +103,8 @@ Detalhes que tornam o sistema robusto:
 
 ```powershell
 # Clone o repositório
-git clone https://github.com/SEU-USUARIO/linkedin-ai.git
-cd linkedin-ai
+git clone https://github.com/Pedrovisk19/Linkedin-Post-Automation.git
+cd Linkedin-Post-Automation
 
 # Crie e ative o ambiente virtual
 python -m venv .venv
@@ -124,8 +124,8 @@ Copy-Item .env.example .env
 **Linux / macOS:**
 
 ```bash
-git clone https://github.com/SEU-USUARIO/linkedin-ai.git
-cd linkedin-ai
+git clone https://github.com/Pedrovisk19/Linkedin-Post-Automation.git
+cd Linkedin-Post-Automation
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -363,7 +363,7 @@ Cobertura de configuração, agentes, curadoria, banco de dados, bot do Discord,
 ## 🗂️ Estrutura do projeto
 
 ```text
-linkedin-ai/
+Linkedin-Post-Automation/
 ├── app/
 │   ├── main.py            # CLI (todos os comandos da tabela acima)
 │   ├── config.py          # configuração centralizada do ambiente
