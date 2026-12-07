@@ -1,0 +1,18 @@
+# IA / agentes
+pydantic-ai>=2.0
+groq>=0.11.0
+tavily-python>=0.5.0
+
+# Integrações
+discord.py>=2.4.0
+APScheduler>=3.10,<4.0
+
+# Dados
+SQLAlchemy>=2.0.30
+
+# Utilidades
+python-dotenv>=1.0.1
+requests>=2.31.0
+
+# Testes
+pytest>=8.2.0

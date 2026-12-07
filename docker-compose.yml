@@ -1,0 +1,9 @@
+services:
+  linkedin-daily:
+    build: .
+    container_name: linkedin-daily
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      # Persistência: banco SQLite, histórico e perfil do autor
+      - ./data:/app/data
